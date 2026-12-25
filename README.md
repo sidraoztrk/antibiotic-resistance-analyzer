@@ -58,9 +58,9 @@ EC958 kromozomunda ResFinder *blaCMY-23* genini bulmuştur. Bu gen veritabanım�
 
 ## Ekran görüntüleri
 
-![Arayüz](screenshots/arayuz.png)
-![K-12 sonucu](screenshots/k12.png)
-![EC958 plazmid sonucu](screenshots/plazmid.png)
+![Arayüz](Screenshots/arayuz.png)
+![K-12 sonucu](Screenshots/k12.png)
+![EC958 plazmid sonucu](Screenshots/plazmid.png)
 
 ## Sınırlılıklar
 - Yalnızca yukarıdaki genler aranır; sonuç çıkmaması bakterinin duyarlı olduğunu göstermez.
